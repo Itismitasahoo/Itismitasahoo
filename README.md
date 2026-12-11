@@ -37,7 +37,7 @@ I'm interested in full-stack development, open source and exploring new areas of
 
 **Tools & Deployment**
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,vercel,render" />
+<img src="https://skillicons.dev/icons?i=github,vscode,vercel,render" />
 
 </div>
 
