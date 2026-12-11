@@ -35,9 +35,9 @@ I'm interested in full-stack development, open source and exploring new areas of
 
 <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb" />
 
-**Tools**
+**Tools & Deployment**
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode" />
+<img src="https://skillicons.dev/icons?i=git,github,vscode,vercel,render" />
 
 </div>
 
